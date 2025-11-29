@@ -1,0 +1,7 @@
+[project]
+name = "antigravity-nda-generator-test"
+version = "0.1.0"
+description = "This repo tries to demonstrate how IDEs like Google Antigravity can be used for legal tasks -- in particular generating a Non-Disclosure Agreement."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
